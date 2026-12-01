@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Mahasiswa — TIFDATA</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside class="side">
+  <div class="brand"><b>TIFDATA</b><small>Student Data Management</small></div>
+  <div class="lbl">MENU UTAMA</div>
+  <nav><a href="dashboard.html" class="">Dashboard</a><a href="data-mahasiswa.html" class="on">Data Mahasiswa</a></nav>
+  <div class="me"><b>Admin Prodi TIF</b><small>Administrator</small><a href="login.html">Keluar</a></div>
+</aside>
+<div class="main">
+  <div class="top"><span>TIFDATA &rsaquo; Data Mahasiswa</span><span>Admin Prodi · Teknik Informatika</span></div>
+  <div class="wrap">
+    <div class="head"><div><h1>Data Mahasiswa</h1><p>Kelola dan pantau seluruh data mahasiswa Teknik Informatika.</p></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="#">Import CSV</a><a class="btn" href="#">Export CSV</a><a class="btn pri" href="tambah-mahasiswa.html">Tambah Mahasiswa</a></div></div>
+    <div class="grid g3">
+      <div class="card stat"><small>Total Data Mahasiswa</small><b>31</b></div>
+      <div class="card stat"><small>Total Angkatan</small><b>7</b></div>
+      <div class="card stat"><small>Total Program Studi</small><b>3</b></div>
+    </div>
+    <form class="card filters" action="data-mahasiswa.html">
+      <div><label>Pencarian</label><input type="text" placeholder="Cari NIM atau nama mahasiswa..."></div>
+      <div><label>Angkatan</label><select><option>Semua Angkatan</option><option>2020</option><option>2021</option><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option>2026</option></select></div>
+      <div><label>Program Studi</label><select><option>Semua Program Studi</option><option>Teknik Informatika</option><option>Sistem Informasi</option><option>Teknologi Informasi</option></select></div>
+      <div style="display:flex;gap:6px"><button class="btn pri">Cari</button><a class="btn" href="data-mahasiswa.html">Reset</a></div>
+    </form>
+    <div class="card" style="overflow-x:auto"><table>
+      <tr><th>No.</th><th>NIM</th><th>Nama Lengkap</th><th>Angkatan</th><th>Program Studi</th><th>Jenis Kelamin</th><th style="text-align:right">Aksi</th></tr>
+      <tr><td>1</td><td><b>200170001</b></td><td>Muhammad Rizky Pratama</td><td><span class="tag">2020</span></td><td>Teknik Informatika</td><td>Laki-laki</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+      <tr><td>2</td><td><b>200170002</b></td><td>Cut Nadia Putri</td><td><span class="tag">2020</span></td><td>Teknik Informatika</td><td>Perempuan</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+      <tr><td>3</td><td><b>200170003</b></td><td>Fajar Ramadhan Siregar</td><td><span class="tag">2020</span></td><td>Sistem Informasi</td><td>Laki-laki</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+      <tr><td>4</td><td><b>210170001</b></td><td>Siti Aisyah Humaira</td><td><span class="tag">2021</span></td><td>Teknik Informatika</td><td>Perempuan</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+      <tr><td>5</td><td><b>210170002</b></td><td>Teuku Arif Maulana</td><td><span class="tag">2021</span></td><td>Teknik Informatika</td><td>Laki-laki</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+      <tr><td>6</td><td><b>210170003</b></td><td>Nurul Hidayah Nasution</td><td><span class="tag">2021</span></td><td>Sistem Informasi</td><td>Perempuan</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+      <tr><td>7</td><td><b>210170004</b></td><td>Ilham Saputra Lubis</td><td><span class="tag">2021</span></td><td>Teknologi Informasi</td><td>Laki-laki</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+      <tr><td>8</td><td><b>220170001</b></td><td>Ahmad Fauzan Hakim</td><td><span class="tag">2022</span></td><td>Teknik Informatika</td><td>Laki-laki</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+      <tr><td>9</td><td><b>220170002</b></td><td>Dina Safitri Harahap</td><td><span class="tag">2022</span></td><td>Teknik Informatika</td><td>Perempuan</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+      <tr><td>10</td><td><b>220170003</b></td><td>Reza Pahlevi Ritonga</td><td><span class="tag">2022</span></td><td>Sistem Informasi</td><td>Laki-laki</td>
+        <td><div class="act"><a class="ib" href="detail-mahasiswa.html" title="Detail">&#128065;</a><a class="ib" href="edit-mahasiswa.html" title="Edit">&#9998;</a><a class="ib d" href="data-mahasiswa.html" title="Hapus">&#128465;</a></div></td></tr>
+    </table>
+    <div class="pg"><span>Menampilkan 1–10 dari 31 data</span>
+      <span><b>1</b><a href="#">2</a><a href="#">3</a><a href="#">4</a><a href="#">Berikutnya</a></span></div></div>
+  </div>
+</div>
+</body>
+</html>

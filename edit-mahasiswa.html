@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edit Data Mahasiswa — TIFDATA</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside class="side">
+  <div class="brand"><b>TIFDATA</b><small>Student Data Management</small></div>
+  <div class="lbl">MENU UTAMA</div>
+  <nav><a href="dashboard.html" class="">Dashboard</a><a href="data-mahasiswa.html" class="on">Data Mahasiswa</a></nav>
+  <div class="me"><b>Admin Prodi TIF</b><small>Administrator</small><a href="login.html">Keluar</a></div>
+</aside>
+<div class="main">
+  <div class="top"><span>TIFDATA &rsaquo; Data Mahasiswa &rsaquo; Edit Data Mahasiswa</span><span>Admin Prodi · Teknik Informatika</span></div>
+  <div class="wrap">
+    <div class="head"><div><h1>Edit Data Mahasiswa</h1><p>Perbarui informasi mahasiswa yang telah terdaftar.</p></div><a class="btn" href="detail-mahasiswa.html">&larr; Kembali</a></div>
+    <div class="card"><h2>Formulir Pembaruan Data</h2>
+      <p style="color:var(--mut);margin:4px 0 18px;font-size:12px">Seluruh kolom bertanda (*) wajib diisi dengan benar.</p>
+      <form class="f" action="data-mahasiswa.html">
+        <div><label>NIM *</label><input type="text" name="nim" value="200170001" placeholder="Contoh: 240170008" maxlength="9"></div>
+        <div><label>Nama Lengkap *</label><input type="text" name="nama" value="Muhammad Rizky Pratama" placeholder="Masukkan nama lengkap mahasiswa"></div>
+        <div><label>Angkatan *</label><select name="angkatan"><option value=''>Pilih Angkatan</option><option selected>2020</option><option>2021</option><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option>2026</option></select></div>
+        <div><label>Program Studi *</label><select name="prodi"><option value=''>Pilih Program Studi</option><option selected>Teknik Informatika</option><option>Sistem Informasi</option><option>Teknologi Informasi</option></select></div>
+        <div><label>Jenis Kelamin *</label><select name="jk"><option value=''>Pilih Jenis Kelamin</option><option selected>Laki-laki</option><option>Perempuan</option></select></div>
+        <div style="grid-column:1/-1;display:flex;justify-content:flex-end;gap:8px"><a class="btn" href="data-mahasiswa.html">Batal</a><button class="btn pri">Simpan Perubahan</button></div>
+      </form></div>
+  </div>
+</div>
+</body>
+</html>

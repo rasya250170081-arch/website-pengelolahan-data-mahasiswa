@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard — TIFDATA</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside class="side">
+  <div class="brand"><b>TIFDATA</b><small>Student Data Management</small></div>
+  <div class="lbl">MENU UTAMA</div>
+  <nav><a href="dashboard.html" class="on">Dashboard</a><a href="data-mahasiswa.html" class="">Data Mahasiswa</a></nav>
+  <div class="me"><b>Admin Prodi TIF</b><small>Administrator</small><a href="login.html">Keluar</a></div>
+</aside>
+<div class="main">
+  <div class="top"><span>TIFDATA &rsaquo; Dashboard</span><span>Admin Prodi · Teknik Informatika</span></div>
+  <div class="wrap">
+    <div class="head"><div><h1>Dashboard</h1><p>Selamat datang kembali, Admin. Ringkasan data mahasiswa Teknik Informatika.</p></div>
+      <div><a class="btn" href="data-mahasiswa.html">Lihat Data Mahasiswa</a> <a class="btn pri" href="tambah-mahasiswa.html">Tambah Mahasiswa</a></div></div>
+    <div class="grid g3">
+      <div class="card stat"><small>Total Mahasiswa</small><b>31</b><small>Mahasiswa terdaftar di sistem</small></div>
+      <div class="card stat"><small>Total Angkatan</small><b>7</b><small>Rentang angkatan 2020–2026</small></div>
+      <div class="card stat"><small>Total Program Studi</small><b>3</b><small>Kategori prodi terdata</small></div>
+    </div>
+    <div class="grid g2">
+      <div class="card" style="margin:0"><h2>Jumlah Mahasiswa Berdasarkan Angkatan</h2>
+        <div class="bars">
+      <div class=""><em>3</em><span style="height:70px"></span>2020</div>
+      <div class=""><em>4</em><span style="height:93px"></span>2021</div>
+      <div class=""><em>5</em><span style="height:117px"></span>2022</div>
+      <div class=""><em>6</em><span style="height:140px"></span>2023</div>
+      <div class=""><em>6</em><span style="height:140px"></span>2024</div>
+      <div class=""><em>4</em><span style="height:93px"></span>2025</div>
+      <div class="last"><em>3</em><span style="height:70px"></span>2026</div>
+        </div></div>
+      <div class="card" style="margin:0"><h2 style="margin-bottom:14px">Distribusi Jenis Kelamin</h2>
+        <div style="display:flex;justify-content:space-between"><span>Laki-laki</span><span>17 (55%)</span></div>
+        <div class="meter"><i style="width:54.8%"></i></div>
+        <div style="display:flex;justify-content:space-between"><span>Perempuan</span><span>14 (45%)</span></div>
+        <div class="meter"><i style="width:45.2%"></i></div>
+        <small style="color:var(--mut)">Total terhitung: 31 Mahasiswa</small></div>
+    </div>
+    <div class="card"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><h2>Data Mahasiswa Terbaru</h2><a href="data-mahasiswa.html" style="font-size:12px">Lihat Semua Data &rarr;</a></div>
+    <table>
+      <tr><th>NIM</th><th>Nama Lengkap</th><th>Angkatan</th><th>Program Studi</th><th style="text-align:right">Aksi</th></tr>
+      <tr><td><b>260170003</b></td><td>Rizal Fahmi</td><td><span class="tag">2026</span></td><td>Teknik Informatika</td><td style="text-align:right"><a class="btn" href="detail-mahasiswa.html">Detail</a></td></tr>
+      <tr><td><b>260170002</b></td><td>Nurul Aini</td><td><span class="tag">2026</span></td><td>Sistem Informasi</td><td style="text-align:right"><a class="btn" href="detail-mahasiswa.html">Detail</a></td></tr>
+      <tr><td><b>260170001</b></td><td>Muhammad Habibi</td><td><span class="tag">2026</span></td><td>Teknik Informatika</td><td style="text-align:right"><a class="btn" href="detail-mahasiswa.html">Detail</a></td></tr>
+      <tr><td><b>250170004</b></td><td>Dewi Lestari</td><td><span class="tag">2025</span></td><td>Teknologi Informasi</td><td style="text-align:right"><a class="btn" href="detail-mahasiswa.html">Detail</a></td></tr>
+      <tr><td><b>250170003</b></td><td>Fikri Maulana</td><td><span class="tag">2025</span></td><td>Sistem Informasi</td><td style="text-align:right"><a class="btn" href="detail-mahasiswa.html">Detail</a></td></tr>
+    </table></div>
+  </div>
+</div>
+</body>
+</html>
